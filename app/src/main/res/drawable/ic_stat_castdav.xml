@@ -1,0 +1,16 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp"
+    android:height="24dp"
+    android:viewportWidth="24"
+    android:viewportHeight="24">
+    <!-- Bold play mark + signal arcs for monochrome notification icon -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M5,5.5C5,4.3 6.3,3.5 7.4,4.1L17.4,9.8C18.5,10.4 18.5,12 17.4,12.6L7.4,18.3C6.3,18.9 5,18.1 5,16.9V5.5ZM7.5,7.4V15L14.2,11.2L7.5,7.4Z" />
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M14.2,4.4C16.8,4.4 19,6.6 19,9.2H17.3C17.3,7.5 15.9,6.1 14.2,6.1V4.4Z" />
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M14.2,1.5C18.5,1.5 22,5 22,9.2H20.3C20.3,5.9 17.6,3.2 14.2,3.2V1.5Z" />
+</vector>

@@ -1,0 +1,6 @@
+{
+  "name": "CastDAV",
+  "description": "Fast read-only local WebDAV server for streaming 4K videos over Wi-Fi to Android TV.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

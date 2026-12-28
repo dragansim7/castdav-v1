@@ -1,0 +1,103 @@
+<resources>
+    <string name="app_name">CastDAV</string>
+    <string name="app_tagline">4K LAN WebDAV Server</string>
+
+    <!-- Tabs -->
+    <string name="tab_server">Server</string>
+    <string name="tab_settings">Settings</string>
+
+    <!-- Server Status -->
+    <string name="status_running">Running</string>
+    <string name="status_starting">Starting…</string>
+    <string name="status_stopping">Stopping…</string>
+    <string name="status_stopped">Stopped</string>
+    <string name="status_error">Error</string>
+
+    <string name="action_start_server">Start Server</string>
+    <string name="action_stop_server">Stop Server</string>
+    <string name="label_uptime">Uptime</string>
+    <string name="label_active_streams">Active Streams</string>
+    <string name="label_last_file">Last File</string>
+    <string name="label_none">None</string>
+    <string name="wifi_disconnected_title">No Wi-Fi LAN Address Found</string>
+    <string name="wifi_disconnected_desc">Connect your phone and FFalcon TV to the same Wi-Fi network so the server gets a local IPv4 address.</string>
+    <string name="storage_missing_banner">All Files Access is required to serve and seek 4K videos directly.</string>
+
+    <!-- CX File Explorer Setup -->
+    <string name="cx_setup_title">CX File Explorer Setup</string>
+    <string name="cx_setup_subtitle">Add Remote → New Location → WebDAV</string>
+    <string name="cx_protocol">Protocol</string>
+    <string name="cx_protocol_value">WebDAV</string>
+    <string name="cx_host">Host</string>
+    <string name="cx_port">Port</string>
+    <string name="cx_username">Username</string>
+    <string name="cx_password">Password</string>
+    <string name="cx_url">Full URL</string>
+    <string name="cx_anonymous">Anonymous / None</string>
+    <string name="cx_copy_desc">Copy %1$s</string>
+    <string name="cx_copied">Copied %1$s</string>
+    <string name="cx_tip_http">Use plain HTTP (do not enable SSL/TLS) and keep Anonymous checked unless Basic Auth is enabled.</string>
+
+    <!-- Shared Folder -->
+    <string name="folder_card_title">Shared Root Folder</string>
+    <string name="folder_change">Change</string>
+    <string name="folder_videos_count">%1$d videos</string>
+    <string name="folder_files_count">%1$d files</string>
+    <string name="folder_not_found">Folder missing or unreadable</string>
+    <string name="folder_browser_title">Choose Video Folder</string>
+    <string name="folder_use_this">Use This Folder</string>
+    <string name="folder_up">Up</string>
+    <string name="folder_cancel">Cancel</string>
+    <string name="folder_empty">No subfolders here</string>
+    <string name="folder_scanning">Scanning…</string>
+
+    <!-- Settings -->
+    <string name="settings_network_title">Server Port &amp; Auth</string>
+    <string name="settings_port_label">Port (1024–65535)</string>
+    <string name="settings_port_error">Enter a port between 1024 and 65535</string>
+    <string name="settings_port_restart_note">Restart the server to apply port or auth changes.</string>
+    <string name="settings_auth_title">HTTP Basic Authentication</string>
+    <string name="settings_auth_subtitle">Optional username &amp; password challenge</string>
+    <string name="settings_username_label">Username</string>
+    <string name="settings_password_label">Password</string>
+    <string name="settings_save">Save Settings</string>
+    <string name="settings_saved">Settings saved</string>
+    <string name="settings_auth_error">Enter both username and password when Auth is enabled</string>
+    <string name="settings_toggle_password">Toggle password visibility</string>
+
+    <!-- Permissions & ColorOS Stability -->
+    <string name="permissions_title">Permissions &amp; ColorOS Stability</string>
+    <string name="permissions_subtitle">Keep 4K streaming smooth with screen off</string>
+    <string name="perm_all_files">All Files Access</string>
+    <string name="perm_all_files_desc">Direct RandomAccessFile &amp; FileChannel 4K seeking</string>
+    <string name="perm_notifications">Notifications</string>
+    <string name="perm_notifications_desc">Persistent foreground status &amp; Stop button</string>
+    <string name="perm_battery">Battery Optimization</string>
+    <string name="perm_battery_desc">Set Unrestricted so ColorOS does not kill the server</string>
+    <string name="perm_granted">Granted</string>
+    <string name="perm_unrestricted">Unrestricted</string>
+    <string name="perm_action_grant">Grant</string>
+    <string name="perm_action_allow">Allow</string>
+    <string name="perm_action_optimize">Optimize</string>
+    <string name="perm_coloros_tip">On Oppo ColorOS: also lock this app in Recents and enable Auto-Launch if you stream overnight.</string>
+
+    <!-- TV Guide -->
+    <string name="tv_guide_title">FFalcon TV Quick Setup</string>
+    <string name="tv_guide_step_1">1. Open CX File Explorer on your TV and select Network → + (New Location).</string>
+    <string name="tv_guide_step_2">2. Pick Remote → WebDAV (plain HTTP, no HTTPS/SSL).</string>
+    <string name="tv_guide_step_3">3. Enter the Host IP and Port shown above, then tap OK.</string>
+
+    <!-- Activity Log -->
+    <string name="log_title">Recent Activity</string>
+    <string name="log_clear">Clear</string>
+    <string name="log_empty_title">No requests yet</string>
+    <string name="log_empty_desc">Start the server and browse from CX File Explorer to see live HTTP traffic here.</string>
+
+    <!-- Foreground Notification -->
+    <string name="notification_channel_name">WebDAV Server Status</string>
+    <string name="notification_channel_desc">Shows running WebDAV address and Stop action</string>
+    <string name="notification_title_running">CastDAV Running</string>
+    <string name="notification_title_starting">Starting CastDAV…</string>
+    <string name="notification_text_waiting_wifi">Waiting for Wi-Fi on port %1$d</string>
+    <string name="notification_action_stop">Stop Server</string>
+</resources>
